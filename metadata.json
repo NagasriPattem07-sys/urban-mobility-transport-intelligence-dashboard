@@ -1,0 +1,6 @@
+{
+  "name": "Urban Mobility & Transport Intelligence Dashboard",
+  "description": "Unified analytics dashboard combining Cycling & Micromobility with Ride Hailing Intelligence, interactive demand heatmaps, trip queries, and live operational metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
